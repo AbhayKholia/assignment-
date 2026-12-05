@@ -1,0 +1,8 @@
+:root {
+  font-family: Arial, sans-serif;
+  color: #000;
+  background: #fff;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
